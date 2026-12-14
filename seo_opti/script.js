@@ -1,8 +1,16 @@
 function toggleAnswer(answerId) {
     const answer = document.getElementById(answerId);
-    if (answer.style.display === 'none') {
-        answer.style.display = 'block';
-    } else {
-        answer.style.display = 'none';
+
+    if (!answer) {
+        return;
+    }
+
+    const isHidden = answer.hidden;
+    answer.hidden = !isHidden;
+
+    const button = document.querySelector(`button[onclick="toggleAnswer('${answerId}')"]`);
+
+    if (button) {
+        button.textContent = isHidden ? "Сховати відповідь" : "Показати відповідь";
     }
 }
