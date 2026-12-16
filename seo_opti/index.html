@@ -35,20 +35,67 @@
 </head>
 
 <body>
-    <header>
+    <header class="site-header">
         <h1>Сайт на якому є все</h1>
         <nav>
             <ul>
-                <li><a href="index.html">Головна</a></li>
+                <li><a href="index.html" aria-current="page">Головна</a></li>
                 <li><a href="films.html">Фільми</a></li>
-                <li><a href="test.html">тести</a></li>
-                <li><a href="animals.html">тварини</a></li>
+                <li><a href="test.html">Тести</a></li>
+                <li><a href="animals.html">Тварини</a></li>
             </ul>
         </nav>
     </header>
-    <button aria-label="Поділитися цією сторінкою" onclick="sharePage()">Поділитися</button>
+
     <main>
-        <p>Ласкаво просимо на наш сайт! Тут ви знайдете найкращі фільми та онлайн тести на кмітливість та логіку.</p>
+        <section class="hero" aria-labelledby="welcome-title">
+            <div class="hero-copy">
+                <span class="eyebrow">Відкрийте нове вже сьогодні</span>
+                <h2 id="welcome-title">Знайди свій новий захопливий напрямок</h2>
+                <p>Подивись добірку цікавих фільмів, перевір свою логіку або дізнайся про дивовижних тварин зі світу
+                    природи.</p>
+                <div class="hero-actions">
+                    <a class="primary-button" href="films.html">Обрати фільм</a>
+                    <button class="secondary-button" aria-label="Поділитися цією сторінкою" type="button"
+                        onclick="sharePage()">Поділитися</button>
+                </div>
+            </div>
+            <div class="hero-orb" aria-hidden="true">
+                <span>Все</span>
+            </div>
+        </section>
+
+        <section class="explore" aria-labelledby="explore-title">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">Обери розділ</span>
+                    <h2 id="explore-title">Що вас цікавить?</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <article class="category-card">
+                    <span class="card-number">01</span>
+                    <h3>Фільми</h3>
+                    <p>Добірка популярних пригодницьких стрічок, трилерів і фантастики.</p>
+                    <a href="films.html">Переглянути добірку <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="category-card">
+                    <span class="card-number">02</span>
+                    <h3>Логіка</h3>
+                    <p>Короткі цікаві задачі для перевірки кмітливості та тренування уваги.</p>
+                    <a href="test.html">Пройти тести <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="category-card">
+                    <span class="card-number">03</span>
+                    <h3>Тварини</h3>
+                    <p>Познайомся з рідкісними видами та їхніми неймовірними особливостями.</p>
+                    <a href="animals.html">Дізнатися більше <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
     </main>
 
     <footer>

@@ -15,8 +15,22 @@ function toggleAnswer(answerId) {
     }
 }
 function sharePage() {
-    navigator.share({
-        title: 'Топ фільмів',
+    const shareData = {
+        title: document.title,
+        text: document.querySelector('meta[name="description"]')?.content || '',
         url: window.location.href
-    });
+    };
+
+    if (navigator.share) {
+        navigator.share(shareData).catch(() => {});
+        return;
+    }
+
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(window.location.href).then(() => {
+            alert('Посилання скопійовано');
+        });
+    } else {
+        prompt('Скопіюйте посилання:', window.location.href);
+    }
 }
