@@ -34,3 +34,17 @@ function sharePage() {
         prompt('Скопіюйте посилання:', window.location.href);
     }
 }
+
+const ticketForm = document.getElementById("ticket-form");
+
+if (ticketForm) {
+    ticketForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const confirmation = document.getElementById("confirmation-message");
+        if (confirmation) {
+            confirmation.style.display = "block";
+            confirmation.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+    });
+}

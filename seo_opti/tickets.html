@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 
 <head>
     <meta charset="UTF-8">
@@ -14,10 +14,10 @@
         <nav>
             <ul>
                 <li><a href="index.html">Головна</a></li>
-                <li><a href="films.html" aria-current="page">Фільми</a></li>
+                <li><a href="films.html">Фільми</a></li>
                 <li><a href="test.html">Тести</a></li>
                 <li><a href="animals.html">Тварини</a></li>
-                <li><a href="planets.html" aria-current="page">Планети</a></li>
+                <li><a href="planets.html">Планети</a></li>
                 <li><a href="tickets.html" aria-current="page">Квитки</a></li>
                 <button class="secondary-button" aria-label="Поділитися цією сторінкою" type="button"
                     onclick="sharePage()">Поділитися</button>
@@ -25,28 +25,39 @@
         </nav>
     </header>
     <main>
-        <div id="main-content">
-            <h2>Про подію</h2>
-            <p>Приєднуйтесь до незабуднього концерту який відбудеться 27 грудня 2026 року в Львові.
-                Очікується відомих музикантів та спеціальні гості.
-            </p><strong>Дата:</strong> 27 грудня 2026 року<p>
-            </p><strong>Місце:</strong>
-            <p>Львів, Україна</p>
+        <div id="main-content" class="tickets-page">
+            <div class="page-heading">
+                <span class="eyebrow">Концерт у Львові</span>
+                <h2>Про подію</h2>
+                <p>Приєднуйтесь до незабутнього концерту 27 грудня 2026 року. Вас чекають відомі музиканти та спеціальні гості.</p>
+                <div class="event-details">
+                    <p><strong>Дата</strong><span>27 грудня 2026 року</span></p>
+                    <p><strong>Місце</strong><span>Львів, Україна</span></p>
+                </div>
+            </div>
+
+            <div class="tickets-layout">
             <section id="tickets">
                 <h2>Бронювання квитків</h2>
                 <form id="ticket-form">
-                    <label for="name">Ім'я:</label>
-                    <input type="text" id="name" name="name" required>
+                    <div class="form-field">
+                        <label for="name">Ім'я</label>
+                        <input type="text" id="name" name="name" required placeholder="Ваше ім'я">
+                    </div>
 
-                    <label for="email">Електронна пошта:</label>
-                    <input type="email" id="email" name="email" required>
+                    <div class="form-field">
+                        <label for="email">Електронна пошта</label>
+                        <input type="email" id="email" name="email" required placeholder="name@example.com">
+                    </div>
 
-                    <label for="ticket-type">Тип квитка:</label>
-                    <select id="ticket-type" name="ticket-type" required>
-                        <option value="">Оберіть тип квитка</option>
-                        <option value="standard">Стандартний - 600 грн</option>
-                        <option value="vip">VIP - 1200 грн</option>
-                    </select>
+                    <div class="form-field">
+                        <label for="ticket-type">Тип квитка</label>
+                        <select id="ticket-type" name="ticket-type" required>
+                            <option value="">Оберіть тип квитка</option>
+                            <option value="standard">Стандартний - 600 грн</option>
+                            <option value="vip">VIP - 1200 грн</option>
+                        </select>
+                    </div>
 
                     <button type="submit">Забронювати квиток</button>
                 </form>
@@ -60,15 +71,17 @@
                 <h2>Контактна інформація</h2>
                 <p>Зв'яжіться з нами, якщо у вас є питання або потрібна допомога:</p>
                 <address>
-                    <p>Електронна пошта: <a href="mailto:info@example.com">info@example.com</a></p>
-                    <p>Телефон: <a href="tel:+380660325886">+380 66 032 58 86</a></p>
+                    <p><strong>Електронна пошта</strong><a href="mailto:info@example.com">info@example.com</a></p>
+                    <p><strong>Телефон</strong><a href="tel:+380660325886">+380 66 032 58 86</a></p>
                 </address>
             </section>
+            </div>
         </div>
-        <footer>
-            <p>&copy; 2026 Топ фільмів для перегляду</p>
-        </footer>
     </main>
+    <footer>
+        <p>&copy; 2026 Квитки на події. Всі права захищені.</p>
+    </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>

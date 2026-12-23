@@ -120,7 +120,7 @@ nav a[aria-current="page"] {
     line-height: 0.96;
 }
 
-.hero-copy > p {
+.hero-copy>p {
     max-width: 620px;
     margin: 24px 0 0;
     color: var(--muted);
@@ -356,6 +356,7 @@ footer {
 }
 
 @media (max-width: 760px) {
+
     header,
     main {
         padding-inline: 16px;
@@ -426,7 +427,7 @@ section div {
     box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
 }
 
-section div > p:first-child {
+section div>p:first-child {
     flex: 1;
     color: var(--text);
     font-size: 1.08rem;
@@ -497,7 +498,7 @@ section button:focus-visible {
     }
 }
 
-main > table {
+main>table {
     width: 100%;
     table-layout: fixed;
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -508,8 +509,8 @@ main > table {
     box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
 }
 
-main > table th,
-main > table td {
+main>table th,
+main>table td {
     padding: 16px 14px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     text-align: left;
@@ -517,36 +518,50 @@ main > table td {
     overflow-wrap: anywhere;
 }
 
-main > table th {
+main>table th {
     color: #ffffff;
     background: rgba(255, 138, 76, 0.16);
     font-size: 0.9rem;
     font-weight: 700;
 }
 
-main > table th:nth-child(1) { width: 14%; }
-main > table th:nth-child(2) { width: 12%; }
-main > table th:nth-child(3) { width: 13%; }
-main > table th:nth-child(4) { width: 17%; }
-main > table th:nth-child(5) { width: 44%; }
+main>table th:nth-child(1) {
+    width: 14%;
+}
 
-main > table tbody tr:nth-child(even) {
+main>table th:nth-child(2) {
+    width: 12%;
+}
+
+main>table th:nth-child(3) {
+    width: 13%;
+}
+
+main>table th:nth-child(4) {
+    width: 17%;
+}
+
+main>table th:nth-child(5) {
+    width: 44%;
+}
+
+main>table tbody tr:nth-child(even) {
     background: rgba(255, 255, 255, 0.025);
 }
 
-main > table tbody tr {
+main>table tbody tr {
     transition: background-color 180ms ease;
 }
 
-main > table tbody tr:hover {
+main>table tbody tr:hover {
     background: rgba(255, 138, 76, 0.09);
 }
 
-main > table tbody tr:last-child td {
+main>table tbody tr:last-child td {
     border-bottom: 0;
 }
 
-main > table img {
+main>table img {
     display: block;
     width: 100%;
     max-width: 100px;
@@ -557,17 +572,222 @@ main > table img {
 }
 
 @media (max-width: 600px) {
-    main > table th,
-    main > table td {
+
+    main>table th,
+    main>table td {
         padding: 12px 8px;
         font-size: 0.82rem;
     }
 
-    main > table th {
+    main>table th {
         font-size: 0.76rem;
     }
 
-    main > table img {
+    main>table img {
         height: 56px;
+    }
+}
+
+/* Ticket page */
+.tickets-page {
+    width: 100%;
+}
+
+.tickets-page .page-heading {
+    margin-top: 0;
+}
+
+.event-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.event-details p {
+    min-width: 210px;
+    margin: 0;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.event-details strong,
+.event-details span {
+    display: block;
+}
+
+.event-details strong {
+    margin-bottom: 5px;
+    color: var(--accent-bright);
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.event-details span {
+    color: var(--text);
+}
+
+.tickets-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.45fr);
+    gap: 20px;
+}
+
+.tickets-layout section {
+    display: block;
+    min-width: 0;
+    margin: 0;
+    padding: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(27, 32, 48, 0.96), rgba(19, 22, 32, 0.96));
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+}
+
+.tickets-layout section h2 {
+    margin: 0 0 22px;
+    font-size: clamp(1.55rem, 3vw, 2.25rem);
+}
+
+.tickets-layout section>p {
+    color: var(--muted);
+    line-height: 1.65;
+}
+
+#ticket-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field:nth-of-type(3) {
+    grid-column: 1 / -1;
+}
+
+.tickets-layout label {
+    color: var(--text);
+    font-size: 0.86rem;
+    font-weight: 700;
+}
+
+.tickets-layout input,
+.tickets-layout select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 10px;
+    outline: none;
+    color: var(--text);
+    background: rgba(9, 11, 18, 0.62);
+    font: inherit;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.tickets-layout select {
+    cursor: pointer;
+}
+
+.tickets-layout input::placeholder {
+    color: #7f8799;
+}
+
+.tickets-layout input:focus,
+.tickets-layout select:focus {
+    border-color: rgba(255, 179, 122, 0.55);
+    box-shadow: 0 0 0 3px rgba(255, 138, 76, 0.11);
+}
+
+#ticket-form button {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: 4px;
+}
+
+.tickets-layout address {
+    display: grid;
+    gap: 12px;
+    margin-top: 22px;
+    font-style: normal;
+}
+
+.tickets-layout address p {
+    margin: 0;
+    padding: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.tickets-layout address strong,
+.tickets-layout address a {
+    display: block;
+}
+
+.tickets-layout address strong {
+    margin-bottom: 6px;
+    color: var(--accent-bright);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+}
+
+.tickets-layout address a {
+    color: var(--text);
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.tickets-layout address a:hover {
+    color: var(--accent-bright);
+}
+
+#confirmation-message {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    background: rgba(255, 138, 76, 0.09);
+}
+
+#confirmation-message p {
+    margin: 0;
+    color: var(--text);
+    line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+    .tickets-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .event-details,
+    #ticket-form {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .event-details p,
+    .form-field:nth-of-type(3),
+    #ticket-form button {
+        grid-column: 1;
+    }
+
+    .tickets-layout section {
+        padding: 20px;
+    }
+
+    #ticket-form button {
+        width: 100%;
     }
 }
