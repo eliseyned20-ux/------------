@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Квитки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Сайт на якому є все</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="films.html" aria-current="page">Фільми</a></li>
+                <li><a href="test.html">Тести</a></li>
+                <li><a href="animals.html">Тварини</a></li>
+                <li><a href="planets.html" aria-current="page">Планети</a></li>
+                <li><a href="tickets.html" aria-current="page">Квитки</a></li>
+                <button class="secondary-button" aria-label="Поділитися цією сторінкою" type="button"
+                    onclick="sharePage()">Поділитися</button>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div id="main-content">
+            <h2>Про подію</h2>
+            <p>Приєднуйтесь до незабуднього концерту який відбудеться 27 грудня 2026 року в Львові.
+                Очікується відомих музикантів та спеціальні гості.
+            </p><strong>Дата:</strong> 27 грудня 2026 року<p>
+            </p><strong>Місце:</strong>
+            <p>Львів, Україна</p>
+            <section id="tickets">
+                <h2>Бронювання квитків</h2>
+                <form id="ticket-form">
+                    <label for="name">Ім'я:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Електронна пошта:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="ticket-type">Тип квитка:</label>
+                    <select id="ticket-type" name="ticket-type" required>
+                        <option value="">Оберіть тип квитка</option>
+                        <option value="standard">Стандартний - 600 грн</option>
+                        <option value="vip">VIP - 1200 грн</option>
+                    </select>
+
+                    <button type="submit">Забронювати квиток</button>
+                </form>
+
+                <div id="confirmation-message" style="display: none;">
+                    <p>Дякуємо за бронювання! Ми надішлемо вам підтвердження на електронну пошту.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Контактна інформація</h2>
+                <p>Зв'яжіться з нами, якщо у вас є питання або потрібна допомога:</p>
+                <address>
+                    <p>Електронна пошта: <a href="mailto:info@example.com">info@example.com</a></p>
+                    <p>Телефон: <a href="tel:+380660325886">+380 66 032 58 86</a></p>
+                </address>
+            </section>
+        </div>
+        <footer>
+            <p>&copy; 2026 Топ фільмів для перегляду</p>
+        </footer>
+    </main>
+</body>
+
+</html>
