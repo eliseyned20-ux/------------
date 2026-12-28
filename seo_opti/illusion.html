@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Ілюзії</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<link rel="stylesheet" href="style.css">
 
 <body>
     <header class="site-header">
@@ -19,14 +19,21 @@
                 <li><a href="animals.html">Тварини</a></li>
                 <li><a href="planets.html">Планети</a></li>
                 <li><a href="tickets.html">Квитки</a></li>
-                <li><a href="illusion.html">Ілюзії</a></li>
-                <button class="secondary-button" aria-label="Поділитися цією сторінкою" type="button"
-                    onclick="sharePage()">Поділитися</button>
+                <li><a href="illusion.html" aria-current="page">Ілюзії</a></li>
             </ul>
-            <main>
-                <h1>Ілюзії</h1>
-                <p>Досліджуйте захоплюючий світ оптичних ілюзій та дізнайтеся, як наш мозок інтерпретує зорову
-                    інформацію.</p>
+            <button class="secondary-button nav-share" aria-label="Поділитися цією сторінкою" type="button"
+                onclick="sharePage()">Поділитися</button>
+        </nav>
+    </header>
+
+    <main class="illusion-page">
+        <div class="page-heading illusion-heading">
+            <span class="eyebrow">Оптичні експерименти</span>
+            <h2>Ілюзії</h2>
+            <p>Досліджуйте захоплюючий світ оптичних ілюзій та дізнайтеся, як наш мозок інтерпретує зорову
+                інформацію.</p>
+        </div>
+        <div class="illusion-gallery-wrap">
                 <section class="illusion-gallery" aria-label="Галерея оптичних ілюзій">
                     <img src="static/i1.jpg" alt="Оптична ілюзія">
                     <img src="static/i2.jpg" alt="Оптична ілюзія">
@@ -39,10 +46,10 @@
                     <img src="static/i9.jpg" alt="Оптична ілюзія">
                     <img src="static/i10.png" alt="Оптична ілюзія">
                 </section>
-            </main>
-        </nav>
-    </header>
+        </div>
+    </main>
 
+    <script src="script.js"></script>
 </body>
 
 </html>
